@@ -1,0 +1,40 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "IIS-LDAP-LoginTest", ".", "{A29E9A83-410C-4D54-B01F-44353D76C77F}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_62263"
+		Debug.AspNetCompiler.PhysicalPath = "..\IIS-LDAP-LoginTest\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_62263\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_62263"
+		Release.AspNetCompiler.PhysicalPath = "..\IIS-LDAP-LoginTest\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_62263\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "62263"
+		SlnRelativePath = "..\IIS-LDAP-LoginTest\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A29E9A83-410C-4D54-B01F-44353D76C77F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A29E9A83-410C-4D54-B01F-44353D76C77F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4B201429-170F-4A55-8A06-146E5E5A3E26}
+	EndGlobalSection
+EndGlobal
